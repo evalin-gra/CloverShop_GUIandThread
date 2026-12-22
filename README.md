@@ -90,15 +90,3 @@ Database yang digunakan bernama `clovershop`, dengan tabel utama:
 ![Laporan Penjualan](Clover/LaporanPenjualan.png)
 
 ---
-
-<p align="center">
-  🍀 **CloverShop**<br>
-  <i>Belajar GUI, Menerapkan Thread, Membangun Aplikasi.</i>
-</p>
-
----
-
-<p align="center">
-  🌱 **CloverShop**<br>
-  <i>Antarmuka Interaktif, Performa Responsif.</i>
-</p>
