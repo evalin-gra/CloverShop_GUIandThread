@@ -3,7 +3,7 @@
 
 **Aplikasi Penjualan | Latihan Materi GUI dan Multithreading pada Java**
 
-| **Nama Pengembang**       | **NIM**         |
+| **Nama**                  | **NIM**         |
 | ------------------------- | --------------- |
 | **EVALINDA GRACIA FAOZI** | **F1D02510048** |
 
