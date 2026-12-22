@@ -1,5 +1,5 @@
 # CloverShop_GUIandThread
-# 🍀 CloverShop
+# # 🍀 CloverShop 🍀
 
 **Aplikasi Penjualan | Latihan Materi GUI dan Multithreading pada Java**
 
@@ -7,11 +7,11 @@
 | ------------------------- | --------------- |
 | **EVALINDA GRACIA FAOZI** | **F1D02510048** |
 
-🌿 Java Swing   •   🧵 SwingWorker   •   MySQL   •    JDBC
+🌿 Java Swing • 🧵 SwingWorker • MySQL • JDBC
 
 ---
 
-## 🍀 Tentang Project
+## Tentang Project 
 
 **CloverShop** merupakan aplikasi penjualan berbasis desktop yang dikembangkan menggunakan bahasa pemrograman Java. Project ini dibuat sebagai penerapan materi **Graphical User Interface (GUI)** dan **Multithreading**.
 
@@ -74,11 +74,27 @@ Database yang digunakan bernama `clovershop`, dengan tabel utama:
 
 ## 📸 Tampilan Aplikasi
 
-1. Halaman Login
-2. Dashboard
-3. Kelola Produk
-4. Transaksi
-5. Laporan
+### 🔐 Halaman Login
+![Halaman Login](Clover/Login.png)
+
+### 🏡 Dashboard
+![Dashboard](Clover/Dashboard.png)
+
+### 📦 Kelola Produk
+![Kelola Produk](Clover/KelolaProduk.png)
+
+### 🛒 Transaksi Penjualan
+![Transaksi Penjualan](Clover/Transaksi.png)
+
+### 📊 Laporan Penjualan
+![Laporan Penjualan](Clover/LaporanPenjualan.png)
+
+---
+
+<p align="center">
+  🍀 **CloverShop**<br>
+  <i>Belajar GUI, Menerapkan Thread, Membangun Aplikasi.</i>
+</p>
 
 ---
 
