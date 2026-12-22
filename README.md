@@ -1,33 +1,31 @@
 # CloverShop_GUIandThread
-# 🌿 CloverShop
-### Aplikasi Penjualan Berbasis GUI dan Multithreading
+# 🍀 CloverShop
 
-<p align="center">
-  **Dikembangkan oleh Evalinda Gracia Faozi**<br>
-  NIM: F1D02510048
-</p>
+**Aplikasi Penjualan | Latihan Materi GUI dan Multithreading pada Java**
 
-<p align="center">
-  Aplikasi penjualan berbasis Java yang menerapkan Graphical User Interface (GUI) dan Multithreading untuk menghasilkan aplikasi yang interaktif dan responsif.
-</p>
+| **Nama Pengembang**       | **NIM**         |
+| ------------------------- | --------------- |
+| **EVALINDA GRACIA FAOZI** | **F1D02510048** |
+
+🌿 Java Swing   •   🧵 SwingWorker   •   MySQL   •    JDBC
 
 ---
 
 ## 🍀 Tentang Project
 
-**CloverShop** merupakan aplikasi penjualan berbasis desktop yang dikembangkan menggunakan bahasa pemrograman Java. Project ini berfokus pada penerapan **Graphical User Interface (GUI)** dan **Multithreading** dalam pengembangan aplikasi.
+**CloverShop** merupakan aplikasi penjualan berbasis desktop yang dikembangkan menggunakan bahasa pemrograman Java. Project ini dibuat sebagai penerapan materi **Graphical User Interface (GUI)** dan **Multithreading**.
 
-GUI digunakan untuk membangun tampilan aplikasi yang interaktif dan memudahkan pengguna dalam mengakses berbagai fitur. Sementara itu, Multithreading diterapkan untuk menjalankan proses tertentu, seperti pengambilan dan pengolahan data dari database, di background tanpa mengganggu responsivitas tampilan aplikasi.
+GUI digunakan untuk membangun tampilan aplikasi yang interaktif dan memudahkan pengguna dalam mengakses berbagai fitur. Sementara itu, Multithreading diterapkan untuk menjalankan proses tertentu di background agar aplikasi tetap responsif saat melakukan pengolahan data.
 
 ## ✨ Fitur Aplikasi
 
-| Fitur | Deskripsi |
-|---|---|
-| 🔐 Login | Halaman autentikasi untuk admin. |
-| 🏡 Dashboard | Menampilkan ringkasan jumlah produk, transaksi, dan total penjualan. |
-| 📦 Kelola Produk | Menambah, mengubah, menghapus, dan melihat data produk. |
-| 🛒 Transaksi | Melakukan pembelian dan menghitung total transaksi. |
-| 📊 Laporan | Menampilkan riwayat dan ringkasan penjualan. |
+| Fitur            | Deskripsi                                                            |
+| ---------------- | -------------------------------------------------------------------- |
+| 🔐 Login         | Halaman autentikasi admin.                                           |
+| 🏡 Dashboard     | Menampilkan ringkasan jumlah produk, transaksi, dan total penjualan. |
+| 📦 Kelola Produk | Menambah, mengubah, menghapus, dan melihat data produk.              |
+| 🛒 Transaksi     | Melakukan pembelian dan menghitung total transaksi.                  |
+| 📊 Laporan       | Menampilkan riwayat dan ringkasan penjualan.                         |
 
 ## 💻 Penerapan GUI
 
@@ -41,48 +39,46 @@ Penerapan GUI pada CloverShop menggunakan **Java Swing** untuk membangun kompone
 - `JTable` – Menampilkan data dalam bentuk tabel.
 - `JComboBox` – Menyediakan pilihan data.
 
-## ⚡ Penerapan Multithreading
+## 🧵 Penerapan Multithreading
 
-Multithreading diterapkan menggunakan **SwingWorker** untuk menjalankan proses database di background thread sehingga proses tersebut tidak menghambat Event Dispatch Thread (EDT) yang bertanggung jawab terhadap tampilan GUI.
+Multithreading diterapkan menggunakan **SwingWorker** untuk menjalankan proses database di background thread agar tidak menghambat responsivitas tampilan aplikasi.
 
 Penerapannya meliputi:
 
 - Mengambil data dari database secara asynchronous.
-- Menjalankan proses login tanpa membuat tampilan aplikasi macet.
-- Memuat informasi dari database di background.
+- Menjalankan proses login di background.
+- Memuat informasi dari database tanpa membuat tampilan macet.
 - Memperbarui tampilan setelah proses selesai menggunakan method `done()`.
-
-Dengan penerapan ini, aplikasi tetap dapat merespons interaksi pengguna selama proses pengolahan data berlangsung.
 
 ## 🛠️ Teknologi yang Digunakan
 
-- **Java** – Bahasa pemrograman utama.
-- **Java Swing** – Membuat tampilan antarmuka aplikasi.
-- **SwingWorker** – Menjalankan proses di background.
-- **MySQL** – Menyimpan dan mengelola data.
-- **XAMPP** – Menjalankan database lokal.
-- **JDBC** – Menghubungkan aplikasi Java dengan MySQL.
+| Teknologi   | Kegunaan                          |
+| ----------- | --------------------------------- |
+| Java        | Bahasa pemrograman utama.         |
+| Java Swing  | Membuat tampilan antarmuka.       |
+| SwingWorker | Menjalankan proses di background. |
+| MySQL       | Menyimpan dan mengelola data.     |
+| XAMPP       | Menjalankan database lokal.       |
+| JDBC        | Menghubungkan Java dengan MySQL.  |
 
 ## 🗄️ Struktur Database
 
-Database yang digunakan bernama `clovershop`, dengan beberapa tabel utama:
+Database yang digunakan bernama `clovershop`, dengan tabel utama:
 
-| Nama Tabel | Keterangan |
-|---|---|
-| `admin` | Menyimpan data akun admin. |
-| `produk` | Menyimpan informasi produk. |
-| `transaksi` | Menyimpan data transaksi penjualan. |
-| `detail_transaksi` | Menyimpan rincian produk dalam setiap transaksi. |
+| Nama Tabel         | Keterangan                                |
+| ------------------ | ----------------------------------------- |
+| `admin`            | Menyimpan data akun admin.                |
+| `produk`           | Menyimpan informasi produk.               |
+| `transaksi`        | Menyimpan data transaksi penjualan.       |
+| `detail_transaksi` | Menyimpan rincian produk dalam transaksi. |
 
 ## 📸 Tampilan Aplikasi
 
-Berikut beberapa tampilan antarmuka aplikasi CloverShop:
-
-- **Halaman Login** – Halaman untuk autentikasi admin.
-- **Halaman Dashboard** – Menampilkan ringkasan informasi penjualan.
-- **Halaman Kelola Produk** – Mengelola data produk.
-- **Halaman Transaksi** – Melakukan pencatatan transaksi.
-- **Halaman Laporan** – Menampilkan laporan penjualan.
+1. Halaman Login
+2. Dashboard
+3. Kelola Produk
+4. Transaksi
+5. Laporan
 
 ---
 
